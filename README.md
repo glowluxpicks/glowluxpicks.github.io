@@ -14,5 +14,6 @@ Visit the site: **https://glowluxpicks.github.io/**
 - [Winter Barrier Routine for Dry Mature Skin](https://glowluxpicks.github.io/articles/winter-barrier-routine.html)
 - [The Morning Skincare Routine for Women Over 40](https://glowluxpicks.github.io/articles/morning-routine-over-40.html)
 - [Luxury Skincare Gifts She Will Actually Use](https://glowluxpicks.github.io/articles/luxury-skincare-gifts-she-will-actually-use.html)
+- [Luxury Foundation for Mature Skin Over 40](https://glowluxpicks.github.io/articles/luxury-foundation-mature-skin-over-40.html)
 
 Every pick is rated 4.3 stars or higher, priced in the prestige tier, and sold through the brand-authorized Amazon Luxury Beauty store.
